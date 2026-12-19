@@ -1,0 +1,37 @@
+name: "Compatibilidad de dispositivo"
+description: "Comparte cómo funciona OPTIK en tu modelo de teléfono (lentes, RAW, controles manuales)"
+title: "[COMPAT] "
+labels: ["compatibilidad"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a probar **OPTIK** en más dispositivos Android.
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: "Resultado general en tu teléfono"
+      options:
+        - "Funciona al 100% (RAW + Manual + todos los lentes)"
+        - "Funciona bien (pero faltan lentes secundarios)"
+        - "Funciona solo en JPG / Auto (sin RAW o sin Manual)"
+        - "No abre o falla gravemente"
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: "Reporte de DIAGNÓSTICO de OPTIK"
+      description: "Configuración → VERSIÓN → DIAGNÓSTICO (incluye automáticamente tu modelo, Android y sensores Camera2)."
+    validations:
+      required: true
+
+  - type: textarea
+    id: comments
+    attributes:
+      label: "Comentarios adicionales (opcional)"
+      placeholder: "Ej. El ultra gran angular no aparece, pero el principal 26MM funciona perfecto en RAW..."
+    validations:
+      required: false

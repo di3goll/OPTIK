@@ -1,0 +1,20 @@
+name: "Sugerencia / Mejora"
+description: "Propón una idea nueva, perfil de color o mejora de experiencia para OPTIK"
+title: "[MEJORA] "
+labels: ["mejora"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "¿Qué te gustaría añadir o mejorar?"
+      placeholder: "Describe tu idea de forma clara y breve..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: "¿Por qué sería útil al tomar fotos?"
+      placeholder: "Ej. Me ayudaría a..."
+    validations:
+      required: false

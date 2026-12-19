@@ -1,0 +1,69 @@
+name: "Reportar error (Bug)"
+description: "Reporta un cierre inesperado, fallo de cámara/flash, RAW o interfaz"
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Para ayudarte rápido, abre **OPTIK** → mantén presionado el visor **3 segundos** → baja a **VERSIÓN** → toca **DIAGNÓSTICO** y pega el reporte abajo (es 100% anónimo, sin fotos ni GPS).
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Tipo de error"
+      options:
+        - "Crash / Cierre inesperado"
+        - "Cámara / Lentes / Flash / Enfoque"
+        - "RAW (.DNG) / Filtros / Lightroom"
+        - "Galería / Rendimiento / Orientación"
+        - "Interfaz / Gestos / Rotación 360°"
+        - "Otro"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: brand
+    attributes:
+      label: "Marca del dispositivo"
+      options:
+        - "Xiaomi / POCO / Redmi"
+        - "Samsung"
+        - "Google Pixel"
+        - "Motorola"
+        - "OnePlus / Oppo / Realme"
+        - "Nothing / Sony / Asus"
+        - "Otra"
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: "Reporte de DIAGNÓSTICO de OPTIK"
+      description: "Pega aquí el texto copiado desde Configuración → VERSIÓN → DIAGNÓSTICO (o escribe tu modelo exacto y versión de Android)."
+      placeholder: |
+        ## Reporte de Diagnóstico — OPTIK
+        - App: OPTIK v1.0.0 ...
+        - Dispositivo: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Pasos para reproducir el error"
+      placeholder: |
+        1. Abrí OPTIK en modo ...
+        2. Toqué ...
+        3. Ocurrió ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Capturas o notas extra (opcional)"
+      description: "Puedes arrastrar capturas de pantalla aquí si ayuda a ver el problema."
+    validations:
+      required: false

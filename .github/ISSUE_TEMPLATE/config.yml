@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Descargar última versión de OPTIK
+    url: https://github.com/di3goll/OPTIK/releases/latest
+    about: Comprueba si ya estás usando el APK más reciente antes de reportar un error.
