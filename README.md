@@ -20,7 +20,7 @@ Sin HDR agresivo, sin IA y sin posprocesamiento.
 <br />
 <br />
 
-<sub><b>Android 9+</b> &nbsp;·&nbsp; <b>16-bit RAW (.DNG)</b> &nbsp;·&nbsp; <b>Gratis</b> &nbsp;·&nbsp; <b>Sin anuncios</b> &nbsp;·&nbsp; <b>Sin permiso de Internet</b></sub>
+<sub><b>Android 9+</b> &nbsp;·&nbsp; <b>16-bit RAW (.DNG)</b> &nbsp;·&nbsp; <b>Gratis</b> &nbsp;·&nbsp; <b>Sin anuncios</b> &nbsp;·&nbsp; <b>Sin telemetría</b></sub>
 
 <br />
 <br />
@@ -43,7 +43,7 @@ Sin HDR agresivo, sin IA y sin posprocesamiento.
 
 ### Instalación rápida
 
-1. Entra a **[Descargar V1.0](https://github.com/di3goll/OPTIK/releases/latest)** y descarga `OPTIK-v1.0.0.apk`.
+1. Entra a **[Descargar V1.0](https://github.com/di3goll/OPTIK/releases/latest)** y descarga `OPTIK-v1.0.apk`.
 2. Abre el archivo en tu Android *(si es tu primera vez instalando un APK, permite "Instalar apps desconocidas")*.
 3. Listo. La primera vez verás un tutorial interactivo breve que puedes saltar en cualquier momento.
 
@@ -73,8 +73,8 @@ Sin HDR agresivo, sin IA y sin posprocesamiento.
 
 <br />
 
-- **Cero conexión a internet:** OPTIK **no declara** `android.permission.INTERNET`. No puede enviar fotos, ubicación ni telemetría a ningún servidor.
-- **Permisos:** `CAMERA` (sensores), `READ_MEDIA_IMAGES` (leer tu carpeta `DCIM/OPTIK`), `ACCESS_COARSE_LOCATION` *(opcional, ciudad/estado en galería)* y `VIBRATE` (háptica).
+- **Privacidad total:** cero anuncios y cero rastreadores. El permiso `INTERNET` se usa **únicamente** para consultar y descargar actualizaciones oficiales desde **GitHub Releases** — ninguna foto, ubicación ni dato personal sale de tu teléfono.
+- **Permisos:** `CAMERA` (sensores), `READ_MEDIA_IMAGES` (leer tu carpeta `DCIM/OPTIK`), `ACCESS_COARSE_LOCATION` *(opcional, ciudad/estado en galería)*, `INTERNET` y `REQUEST_INSTALL_PACKAGES` *(actualizador integrado desde GitHub Releases)*, y `VIBRATE` (háptica).
 - **Huella oficial del certificado de firma (SHA-256):**
   ```text
   88976828c2ca3e599824add7147bf26f477b5e84af4af479472225967ba56647
@@ -97,5 +97,5 @@ Sin HDR agresivo, sin IA y sin posprocesamiento.
 ---
 
 <div align="center">
-<sub>OPTIK v1.0.0 &nbsp;·&nbsp; <a href="CHANGELOG.md">Changelog</a> &nbsp;·&nbsp; <a href="LICENSE">Licencia Freeware (Código cerrado)</a></sub>
+<sub>OPTIK v1.0 &nbsp;·&nbsp; <a href="CHANGELOG.md">Changelog</a> &nbsp;·&nbsp; <a href="LICENSE">Licencia Freeware (Código cerrado)</a></sub>
 </div>
