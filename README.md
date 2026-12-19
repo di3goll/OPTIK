@@ -74,7 +74,7 @@ Sin HDR agresivo, sin IA y sin posprocesamiento.
 <br />
 
 - **Privacidad total:** cero anuncios y cero rastreadores. El permiso `INTERNET` se usa **únicamente** para consultar y descargar actualizaciones oficiales desde **GitHub Releases** — ninguna foto, ubicación ni dato personal sale de tu teléfono.
-- **Permisos:** `CAMERA` (sensores), `READ_MEDIA_IMAGES` (leer tu carpeta `DCIM/OPTIK`), `ACCESS_COARSE_LOCATION` *(opcional, ciudad/estado en galería)*, `INTERNET` y `REQUEST_INSTALL_PACKAGES` *(actualizador integrado desde GitHub Releases)*, y `VIBRATE` (háptica).
+- **Permisos:** `CAMERA` (sensores), `READ_MEDIA_IMAGES` (leer tu carpeta `DCIM/OPTIK`), `ACCESS_COARSE_LOCATION` *(opcional, ciudad/estado en galería)*, `POST_NOTIFICATIONS` *(opcional, aviso cuando sale una nueva versión)*, `INTERNET` y `REQUEST_INSTALL_PACKAGES` *(actualizador integrado desde GitHub Releases)*, y `VIBRATE` (háptica).
 - **Huella oficial del certificado de firma (SHA-256):**
   ```text
   88976828c2ca3e599824add7147bf26f477b5e84af4af479472225967ba56647
