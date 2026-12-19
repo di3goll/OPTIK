@@ -1,78 +1,101 @@
+<div align="center">
+
+<img src="assets/icon.png" width="76" height="76" alt="OPTIK" style="border-radius: 18px;" />
+
 # OPTIK
 
-**Cámara manual para Android enfocada en fotografía sin posprocesamiento algorítmico.**  
-Interfaz industrial minimalista, captura 16-bit Bayer RAW (`.DNG`), perfiles fílmicos OpenGL ES en tiempo real y diseño modular adaptable 360°.
+**Fotografía pura en Android.**  
+Sin HDR agresivo, sin IA y sin posprocesamiento.
 
-> **Gratuita · Sin anuncios · Sin rastreadores · Sin permiso de Internet.**
+<br />
 
----
+<a href="https://github.com/di3goll/OPTIK/releases/latest">
+  <img src="assets/btn-download-android.svg" height="46" alt="Descargar APK para Android" />
+</a>
+&nbsp;
+<a href="https://github.com/di3goll/OPTIK/issues/new/choose">
+  <img src="assets/btn-report-bug.svg" height="46" alt="Reportar error" />
+</a>
 
-## Descarga Oficial
+<br />
+<br />
 
-Descarga siempre la versión más reciente desde la pestaña **[Releases](https://github.com/di3goll/OPTIK/releases/latest)**:
+<sub><b>Android 9+</b> &nbsp;·&nbsp; <b>16-bit RAW (.DNG)</b> &nbsp;·&nbsp; <b>Gratis</b> &nbsp;·&nbsp; <b>Sin anuncios</b> &nbsp;·&nbsp; <b>Sin permiso de Internet</b></sub>
 
-1. Descarga `OPTIK-v1.0.0.apk` desde **Releases**.
-2. *(Opcional recomendado)* Verifica su integridad comparando el hash **SHA-256** publicado en el archivo `.sha256` del mismo release.
-3. Abre el APK en tu teléfono Android (si es la primera vez, permite *"Instalar apps desconocidas"* para tu navegador o gestor de archivos).
+<br />
+<br />
 
----
+<img src="assets/mockup.png" width="680" alt="OPTIK interfaz en Android" />
 
-## Características Principales
-
-- **Sin HDR agresivo ni sobreprocesamiento IA:** flujo Camera2 con reducción de ruido, nitidez artificial y curvas de tono reducidas al mínimo.
-- **Captura 16-bit Bayer RAW (`.DNG`) + `PNG` / `JPG`:** incrusta metadatos completos de cámara, lente (`LensMake`, `LensModel`, `LensSpecification`), Copyright y mapa óptico `GainMap` para edición en **Adobe Lightroom** / Camera Raw.
-- **Perfiles de color OpenGL ES 100% WYSIWYG** (desliza izquierda/derecha sobre el visor):
-  - `NORMAL` · Óptica neutra natural
-  - `NIHON` · Editorial japonés de día
-  - `KYOTO` · Inspirado en película japonesa (*Classic Neg*)
-  - `SHIBUYA` · Nocturno Tokio (cobalto y tungsteno)
-  - `B&N` · Monocromo de alto contraste estilo Hasselblad con grano fino
-  - `OFF` · Sensor puro sin procesado
-- **6 relaciones de aspecto arrastrables:** `1:1`, `6:7`, `3:4`, `2:3`, `9:16` y `1:2` en vertical y horizontal.
-- **Control manual completo:** `ISO`, `Velocidad`, `EV`, `Enfoque manual` por dioptrías, `Presets` (`OFF`, `FLASH`, `SLOW`, `FAST`) y selección directa de lentes físicos.
-- **Interfaz modular 360°:** mantén presionado cualquier módulo (barra de sliders, herramientas `2×2`, foto, `EV` u obturador) para reorganizar la cámara a tu gusto.
-- **Galería editorial integrada** con metadatos técnicos y ubicación opcional (`CIUDAD → ESTADO`).
+</div>
 
 ---
 
-## Privacidad y Seguridad
+### Cómo se usa
 
-- OPTIK **NO solicita el permiso `android.permission.INTERNET`**. Es técnicamente imposible que envíe tus fotos, tu ubicación o cualquier dato a servidores externos.
+- **Enfoque y filtros:** toca el visor para enfocar; desliza horizontalmente sobre el visor para cambiar de perfil (`NORMAL`, `NIHON`, `KYOTO`, `SHIBUYA`, `B&N` estilo Hasselblad, `OFF`).
+- **Formatos y Galería:** arrastra la barra blanca del visor para elegir entre `1:1`, `6:7`, `3:4`, `2:3`, `9:16` y `1:2`. Arrástrala hasta arriba (o toca la miniatura B&N) para abrir la **Galería**.
+- **Configuración:** mantén presionado el visor **3 segundos** para elegir formato (`RAW + PNG`, `RAW`, `JPG`), copyright, cuadrícula y color de interfaz.
+- **Controles manuales:** toca `Lentes`, `Modo`, `Enfoque` o `Preset` en 1 toque; desliza `ISO`, `Vel` o `EV` (doble toque vuelve a `Auto`).
+- **Diseño modular:** mantén presionado cualquier bloque —incluidos los deslizadores y el obturador— y arrástralo para reordenar tu cámara. Funciona en **360°** (vertical y horizontal).
+
+---
+
+### Instalación rápida
+
+1. Entra a **[Releases](https://github.com/di3goll/OPTIK/releases/latest)** y descarga `OPTIK-v1.0.0.apk`.
+2. Abre el archivo en tu Android *(si es tu primera vez instalando un APK, permite "Instalar apps desconocidas")*.
+3. Listo. La primera vez verás un tutorial interactivo breve que puedes saltar en cualquier momento.
+
+---
+
+<details>
+<summary><b>Especificaciones técnicas y compatibilidad</b></summary>
+
+<br />
+
+- **Motor:** Android Camera2 nativo + OpenGL ES en tiempo real (100% WYSIWYG entre visor y exportación).
+- **Captura:** 16-bit Bayer RAW (`.DNG` con `GainMap` óptico) y `PNG` / `JPG` con metadatos completos de cámara y lente (`Make`, `Model`, `LensMake`, `LensModel`, `LensSpecification`, `ApertureValue`, `ExposureBiasValue`) listos para **Adobe Lightroom**.
+- **Requisitos:** Android 9.0 (API 28) o superior.
+
+| Dispositivo | Soporte |
+|---|---|
+| **Android 9+ con Camera2 `FULL` / `LEVEL_3`** | Completo (RAW 16-bit `.DNG`, ISO/Vel/Enfoque manual, filtros OpenGL). |
+| **Android 9+ con Camera2 `LIMITED`** | Compatible con fallback automático a JPG/Auto si el sensor no expone RAW o manual. |
+| **Android 8.1 o inferior / Camera2 `LEGACY`** | No compatible. |
+
+*Nota:* Algunos fabricantes restringen lentes secundarios (gran angular/macro/tele) a apps de terceros; en esos equipos OPTIK mostrará el lente principal y el frontal.
+
+</details>
+
+<details>
+<summary><b>Privacidad, permisos y verificación de seguridad (SHA-256)</b></summary>
+
+<br />
+
+- **Cero conexión a internet:** OPTIK **no declara** `android.permission.INTERNET`. No puede enviar fotos, ubicación ni telemetría a ningún servidor.
+- **Permisos:** `CAMERA` (sensores), `READ_MEDIA_IMAGES` (leer tu carpeta `DCIM/OPTIK`), `ACCESS_COARSE_LOCATION` *(opcional, ciudad/estado en galería)* y `VIBRATE` (háptica).
 - **Huella oficial del certificado de firma (SHA-256):**
   ```text
   88976828c2ca3e599824add7147bf26f477b5e84af4af479472225967ba56647
   ```
-- **Permisos usados:**
-  - `CAMERA` — control directo de sensores Camera2.
-  - `READ_MEDIA_IMAGES` — leer tus capturas dentro de `DCIM/OPTIK`.
-  - `ACCESS_COARSE_LOCATION` *(opcional)* — etiquetar ciudad/estado en tu galería.
-  - `VIBRATE` — respuesta háptica táctil.
+- Cada release incluye su archivo `.sha256` para verificar la integridad del APK antes de instalar.
+
+</details>
+
+<details>
+<summary><b>¿Encontraste un error en tu teléfono? (Diagnóstico en 1 toque)</b></summary>
+
+<br />
+
+1. En OPTIK mantén presionado el visor **3 segundos** para abrir **Configuración**.
+2. Baja a **VERSIÓN** y toca **`DIAGNÓSTICO`** (copia un reporte técnico 100% anónimo, sin fotos ni GPS).
+3. Abre un **[Nuevo Issue](https://github.com/di3goll/OPTIK/issues/new/choose)** y pégalo ahí.
+
+</details>
 
 ---
 
-## Compatibilidad
-
-| Nivel | Comportamiento |
-|---|---|
-| **Android 9+ con Camera2 `FULL` / `LEVEL_3`** | **Soporte completo** (RAW 16-bit DNG, manual ISO/SS/MF, filtros OpenGL). |
-| **Android 9+ con Camera2 `LIMITED`** | Funciona con fallback automático a JPG/Auto si el fabricante no expone RAW o sensor manual. |
-| **Android 8.1 o inferior / Camera2 `LEGACY`** | No compatible (`minSdk 28`). |
-
-*Nota:* Algunos fabricantes (ciertos modelos de Samsung, Huawei, Oppo o Vivo) ocultan lentes secundarios a apps de terceros; en esos equipos OPTIK mostrará el lente principal y el frontal.
-
----
-
-## ¿Encontraste un error en tu teléfono?
-
-OPTIK incluye un diagnóstico local 100% anónimo (sin fotos ni GPS):
-
-1. Mantén presionado el visor **3 segundos** para abrir **Configuración**.
-2. Baja hasta **VERSIÓN** y toca **`DIAGNÓSTICO`**.
-3. El reporte técnico se copia automáticamente al portapapeles.
-4. Abre un **[Nuevo Issue](https://github.com/di3goll/OPTIK/issues/new/choose)** y pégalo ahí.
-
----
-
-## Licencia
-
-OPTIK se distribuye de forma **gratuita** bajo licencia **Freeware — Todos los derechos reservados** (ver [LICENSE](LICENSE)). El código fuente es propietario; se prohíbe la ingeniería inversa, redistribución modificada o venta.
+<div align="center">
+<sub>OPTIK v1.0.0 &nbsp;·&nbsp; <a href="CHANGELOG.md">Changelog</a> &nbsp;·&nbsp; <a href="LICENSE">Licencia Freeware (Código cerrado)</a></sub>
+</div>
