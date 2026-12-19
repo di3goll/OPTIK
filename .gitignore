@@ -1,0 +1,4 @@
+# Los binarios firmados se suben únicamente en GitHub Releases (no al historial Git)
+release-assets/
+*.apk
+*.sha256
