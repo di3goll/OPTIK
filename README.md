@@ -43,7 +43,7 @@ Sin HDR agresivo, sin IA y sin posprocesamiento.
 
 ### Instalación rápida
 
-1. Entra a **[Desgargar V1.0](https://github.com/di3goll/OPTIK/releases/latest)** y descarga `OPTIK-v1.0.0.apk`.
+1. Entra a **[Descargar V1.0](https://github.com/di3goll/OPTIK/releases/latest)** y descarga `OPTIK-v1.0.0.apk`.
 2. Abre el archivo en tu Android *(si es tu primera vez instalando un APK, permite "Instalar apps desconocidas")*.
 3. Listo. La primera vez verás un tutorial interactivo breve que puedes saltar en cualquier momento.
 
